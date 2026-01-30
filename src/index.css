@@ -1,0 +1,83 @@
+/* NUCLEAR RESET - FORCE BLACK */
+:root {
+  background-color: #000000;
+  color: #00FF41;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  background-color: #000000 !important; /* FORCE PITCH BLACK */
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  max-width: 1280px;
+  padding: 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* GLOW EFFECTS */
+.neon-text {
+  color: #00FF41;
+  text-shadow: 0 0 10px #00FF41, 0 0 20px #00FF41, 0 0 40px #00FF41;
+}
+
+.box-glow {
+  background: rgba(0, 20, 0, 0.95); /* DARKER BOX */
+  border: 1px solid #00FF41;
+  box-shadow: 0 0 20px rgba(0, 255, 65, 0.3);
+  padding: 40px;
+  border-radius: 5px;
+  margin-top: 20px;
+  width: 100%;
+  max-width: 500px;
+}
+
+/* BUTTONS */
+button {
+  background-color: #00FF41;
+  color: #000000;
+  border: 1px solid #00FF41;
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  font-weight: 900;
+  cursor: pointer;
+  font-family: 'Courier New', Courier, monospace;
+  text-transform: uppercase;
+  margin-top: 15px;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 0 10px #00FF41;
+}
+
+button:hover {
+  background-color: #ffffff;
+  color: #000000;
+  box-shadow: 0 0 30px #ffffff;
+  border-color: #ffffff;
+}
+
+.price-tag {
+  font-size: 3.5rem;
+  font-weight: 800;
+  display: block;
+  margin-bottom:
