@@ -8,44 +8,56 @@ function App() {
   };
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', minHeight: '100vh', justifyContent: 'center' }}>
+    <div style={{ paddingBottom: '88px', width: '100%' }}>
       
-      {/* HEADER */}
-      <h1 className="neon-text" style={{ fontSize: '4rem', margin: 0 }}>888</h1>
-      <p style={{ letterSpacing: '5px', fontSize: '1rem', marginTop: '-10px', color: '#00FF41' }}>THE FREQUENCY</p>
-
-      {/* THE PROMISE (Fixed Symbols) */}
-      <div style={{ maxWidth: '600px', margin: '40px 0', textAlign: 'left', color: '#00FF41', fontFamily: 'monospace' }}>
-        <p>&gt; INITIALIZING WEALTH PROTOCOL...</p>
-        <p>&gt; TARGET: UNLOCKING 5 AM DISCIPLINE.</p>
-        <p>&gt; STATUS: <span style={{color: 'red'}}>UNAUTHORIZED</span></p>
+      {/* 1. THE SACRED HEADER */}
+      <div style={{ marginTop: '40px', letterSpacing: '8px' }}>
+        <p style={{ fontSize: '0.8rem', color: '#888' }}>FREQUENCY DETECTED</p>
+        <h1 className="neon-text" style={{ fontSize: '5rem', margin: 0, lineHeight: '1' }}>888</h1>
+        <p style={{ color: '#00FF41', fontSize: '1.2rem' }}>SATURN WEALTH PROTOCOL</p>
       </div>
 
-      {/* THE PRODUCT BOX */}
-      <div className="box-glow" style={{ width: '100%', maxWidth: '500px' }}>
-        <h2 style={{ borderBottom: '1px solid #00FF41', paddingBottom: '10px', color: '#00FF41' }}>ACCESS GRANTED:</h2>
-        
-        <ul style={{ listStyle: 'none', padding: 0, textAlign: 'left', color: '#fff' }}>
-          <li style={{ padding: '10px 0' }}>[X] <b>THE 888 COMMAND CENTER</b> (Web App)</li>
-          <li style={{ padding: '10px 0' }}>[X] <b>04:55 WAKE UP ALARM</b> (Audio)</li>
-          <li style={{ padding: '10px 0' }}>[X] <b>SUBLIMINAL FOCUS TRACK</b> (MP3)</li>
-          <li style={{ padding: '10px 0' }}>[X] <b>5 AM WALLPAPER PACK</b> (Zip)</li>
+      {/* 2. THE VISUAL SIGIL (SPINNING OCTAGON) */}
+      <div className="octagon spin-slow">
+        <span style={{ fontSize: '3rem', fontWeight: 'bold', color: '#00FF41' }}>∞</span>
+      </div>
+
+      {/* 3. THE PROMISE (NUMEROLOGY DECODED) */}
+      <div style={{ textAlign: 'left', maxWidth: '600px', margin: '0 auto', color: '#ccc' }}>
+        <p style={{ marginBottom: '16px' }}>&gt; 8 IS THE NUMBER OF MONEY.</p>
+        <p style={{ marginBottom: '16px' }}>&gt; 8 IS THE INFINITY LOOP.</p>
+        <p style={{ marginBottom: '16px' }}>&gt; 8 IS THE HOUR WE CONQUER.</p>
+      </div>
+
+      {/* 4. THE 8 BENEFITS GRID */}
+      <div className="benefit-box">
+        <h2 style={{ borderBottom: '1px solid #004400', paddingBottom: '8px', marginBottom: '16px' }}>
+          THE 888 ARSENAL
+        </h2>
+        <ul style={{ listStyle: 'none', padding: 0, textAlign: 'left', lineHeight: '2' }}>
+          <li>[01] <b>THE 5 AM ALARM</b> (Audio)</li>
+          <li>[02] <b>WEALTH MANIFESTOR</b> (App)</li>
+          <li>[03] <b>DISCIPLINE TRACKER</b> (Web)</li>
+          <li>[04] <b>SUBLIMINAL FOCUS</b> (MP3)</li>
+          <li>[05] <b>INFINITY WALLPAPERS</b> (4K)</li>
+          <li>[06] <b>THE TRADER'S MINDSET</b> (PDF)</li>
+          <li>[07] <b>SATURN FREQUENCY</b> (Audio)</li>
+          <li>[08] <b>SOURCE CODE ACCESS</b> (React)</li>
         </ul>
-
-        <div style={{ marginTop: '30px', textAlign: 'center' }}>
-          <span className="price-tag neon-text">₹888</span>
-          <br/>
-          <button onClick={handleBuy}>
-            INITIATE TRANSFER
-          </button>
-          <p style={{ fontSize: '0.7rem', marginTop: '10px', opacity: 0.7, color: '#888' }}>SECURE PAYU GATEWAY // INSTANT ACCESS</p>
-        </div>
       </div>
 
-      {/* FOOTER */}
-      <div style={{ marginTop: '50px', fontSize: '0.8rem', color: '#444' }}>
-        <p>OPERATOR: C. JONES SNOWIN</p>
-        <p>SYSTEM ID: FREQ-888-V1</p>
+      {/* 5. THE CLOSING DEAL */}
+      <div style={{ marginTop: '24px' }}>
+        <p style={{ fontSize: '0.9rem', letterSpacing: '2px' }}>PRICE LOCKED AT</p>
+        <span className="neon-text" style={{ fontSize: '4rem', fontWeight: 'bold' }}>₹888</span>
+        
+        <button className="buy-btn" onClick={handleBuy}>
+          CLAIM ACCESS
+        </button>
+        
+        <p style={{ fontSize: '0.7rem', marginTop: '16px', color: '#555' }}>
+          ONLY 8 SLOTS REMAINING // SECURE GATEWAY
+        </p>
       </div>
 
     </div>

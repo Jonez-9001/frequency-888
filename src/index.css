@@ -1,4 +1,4 @@
-/* NUCLEAR RESET - FORCE BLACK */
+/* SATURN PROTOCOL: PITCH BLACK */
 :root {
   background-color: #000000;
   color: #00FF41;
@@ -12,73 +12,92 @@
 }
 
 html, body {
-  background-color: #000000 !important; /* FORCE PITCH BLACK */
-  height: 100%;
+  background-color: #000000 !important;
   width: 100%;
+  height: 100%;
   overflow-x: hidden;
 }
 
 body {
   display: flex;
   justify-content: center;
-  align-items: center;
   min-height: 100vh;
 }
 
 #root {
   width: 100%;
-  max-width: 1280px;
-  padding: 2rem;
+  max-width: 888px; /* NUMEROLOGY WIDTH */
+  padding: 0 16px;
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
 }
 
-/* GLOW EFFECTS */
+/* THE SACRED GEOMETRY (OCTAGONS) */
+.octagon {
+  width: 150px;
+  height: 150px;
+  background: black;
+  border: 2px solid #00FF41;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 40px auto;
+  /* CLIP PATH MAKES IT AN 8-SIDED SHAPE */
+  clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+  box-shadow: 0 0 88px rgba(0, 255, 65, 0.2);
+  transition: all 0.8s;
+}
+
+.octagon:hover {
+  transform: scale(1.1) rotate(45deg);
+  box-shadow: 0 0 88px rgba(0, 255, 65, 0.6);
+}
+
+.spin-slow {
+  animation: spin 88s linear infinite; /* 88 SECONDS LOOP */
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* TEXT EFFECTS */
 .neon-text {
   color: #00FF41;
-  text-shadow: 0 0 10px #00FF41, 0 0 20px #00FF41, 0 0 40px #00FF41;
+  text-shadow: 0 0 8px #00FF41, 0 0 16px #00FF41;
 }
 
-.box-glow {
-  background: rgba(0, 20, 0, 0.95); /* DARKER BOX */
+.benefit-box {
   border: 1px solid #00FF41;
-  box-shadow: 0 0 20px rgba(0, 255, 65, 0.3);
-  padding: 40px;
-  border-radius: 5px;
-  margin-top: 20px;
-  width: 100%;
-  max-width: 500px;
+  padding: 24px;
+  margin: 16px 0;
+  background: rgba(0, 8, 0, 0.9);
+  /* SLIGHT OCTAGON CLIP */
+  clip-path: polygon(5% 0%, 95% 0%, 100% 20%, 100% 80%, 95% 100%, 5% 100%, 0% 80%, 0% 20%);
 }
 
-/* BUTTONS */
-button {
+/* THE BUY BUTTON (OCTAGON) */
+.buy-btn {
   background-color: #00FF41;
   color: #000000;
-  border: 1px solid #00FF41;
-  padding: 15px 40px;
-  font-size: 1.2rem;
+  border: none;
+  width: 100%;
+  max-width: 300px;
+  padding: 24px 0;
+  font-size: 1.5rem;
   font-weight: 900;
   cursor: pointer;
-  font-family: 'Courier New', Courier, monospace;
   text-transform: uppercase;
-  margin-top: 15px;
-  transition: all 0.2s ease-in-out;
-  box-shadow: 0 0 10px #00FF41;
+  letter-spacing: 4px;
+  margin-top: 32px;
+  clip-path: polygon(10% 0%, 90% 0%, 100% 50%, 90% 100%, 10% 100%, 0% 50%);
+  transition: all 0.3s;
 }
 
-button:hover {
-  background-color: #ffffff;
-  color: #000000;
-  box-shadow: 0 0 30px #ffffff;
-  border-color: #ffffff;
-}
-
-.price-tag {
-  font-size: 3.5rem;
-  font-weight: 800;
-  display: block;
-  margin-bottom: 20px;
+.buy-btn:hover {
+  background-color: white;
+  box-shadow: 0 0 88px white;
 }
